@@ -10,14 +10,6 @@ export type Track = {
   texto: string[];
 };
 
-/**
- * =====================================================================
- *  COMO ADICIONAR OS ARQUIVOS MP3
- *  1. Coloque a pasta audios/ (1.mp3 a 15.mp3) dentro de public/.
- *  2. Os caminhos abaixo já apontam para /audios/1.mp3 até /audios/15.mp3.
- *  3. Enquanto `mp3` for '', o app lê a oração com a voz do navegador.
- * =====================================================================
- */
 export const TRACKS: Track[] = [
   {
     id: 1,
@@ -26,7 +18,7 @@ export const TRACKS: Track[] = [
     referencia: '1 Pedro 5:7',
     duracao: '3 min',
     categoria: 'ansiedade',
-    mp3: '/audios/1.mp3',
+    mp3: '/audios/audios/1.mp3',
     texto: [
       'Senhor, aqui estou diante de Ti com o coração acelerado e a mente cansada. Eu escolho, neste momento, entregar em Tuas mãos tudo aquilo que não consigo controlar.',
       'Tua Palavra diz que lançamos sobre Ti toda a nossa ansiedade porque Tu tens cuidado de mim. Então eu lanço. Eu solto. Eu deixo de carregar o que já é Teu.',
@@ -41,7 +33,7 @@ export const TRACKS: Track[] = [
     referencia: 'João 14:27',
     duracao: '4 min',
     categoria: 'dormir',
-    mp3: '/audios/2.mp3',
+    mp3: '/audios/audios/2.mp3',
     texto: [
       'Pai, o dia chegou ao fim. O que fiz ficou feito, o que não fiz está nas Tuas mãos. Eu fecharei os meus olhos confiando em Ti.',
       'A paz que vens de Ti é diferente de toda paz do mundo: ela guarda o coração e acalma a mente. Cobre o meu sono com essa paz agora.',
@@ -56,7 +48,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 91:5',
     duracao: '3 min',
     categoria: 'dormir',
-    mp3: '/audios/3.mp3',
+    mp3: '/audios/audios/3.mp3',
     texto: [
       'Senhor, quando a noite se fecha em volta de mim, o medo procura espaço na minha mente. Mas Tu habitas o esconderijo do Altíssimo, e eu me abrigo em Ti.',
       'Nenhum espanto noturno, nenhuma sombra, nenhuma preocupação terá a última palavra sobre a minha noite, porque o meu descanso está em Tuas mãos.',
@@ -71,7 +63,7 @@ export const TRACKS: Track[] = [
     referencia: 'Isaías 26:3',
     duracao: '4 min',
     categoria: 'ansiedade',
-    mp3: '/audios/4.mp3',
+    mp3: '/audios/audios/4.mp3',
     texto: [
       'Deus, a minha mente acelera e multiplica pensamentos. Cala, agora, todo tumulto dentro de mim.',
       'Ajuda-me a fixar os meus pensamentos em Ti, naquilo que é verdadeiro e traz descanso. Toma o lugar de toda preocupação.',
@@ -86,7 +78,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 5:3',
     duracao: '3 min',
     categoria: 'dia',
-    mp3: '/audios/5.mp3',
+    mp3: '/audios/audios/5.mp3',
     texto: [
       'Senhor, o sol nasceu e a Tua misericórdia se renovou para este dia. Antes de qualquer compromisso, venho primeiro a Ti.',
       'Dirige os meus passos, os meus planos e as minhas palavras. Que tudo o que eu fizer hoje Te agrade e faça o bem ao próximo.',
@@ -101,7 +93,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 20:1',
     duracao: '4 min',
     categoria: 'ansiedade',
-    mp3: '/audios/6.mp3',
+    mp3: '/audios/audios/6.mp3',
     texto: [
       'Deus do meu socorro, neste momento de angústia, eu clamo a Ti. A pressão aperta, mas a minha esperança está em Ti.',
       'Respira comigo, minha alma. O Senhor está perto dos que têm o coração quebrantado. Ele não desvia o rosto de quem O busca.',
@@ -116,7 +108,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 118:24',
     duracao: '3 min',
     categoria: 'dia',
-    mp3: '/audios/7.mp3',
+    mp3: '/audios/audios/7.mp3',
     texto: [
       'Pai, obrigado pela noite que passou e pelo novo dia que começa. Obrigado pelo ar que respiro, pela força do meu corpo, pelas pessoas que amo.',
       'Ensina-me a enxergar as pequenas graças de hoje: um café, um sorriso, um recomeço. A gratidão expande o meu coração.',
@@ -131,7 +123,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 4:8',
     duracao: '4 min',
     categoria: 'dormir',
-    mp3: '/audios/8.mp3',
+    mp3: '/audios/audios/8.mp3',
     texto: [
       'Senhor, em paz me deito e logo adormeço, porque só Tu me fazes habitar em segurança.',
       'Relaxa os meus ombros, desacelera o meu coração e apaga da minha mente tudo o que me perturba.',
@@ -146,7 +138,7 @@ export const TRACKS: Track[] = [
     referencia: 'Provérbios 3:5',
     duracao: '4 min',
     categoria: 'ansiedade',
-    mp3: '/audios/9.mp3',
+    mp3: '/audios/audios/9.mp3',
     texto: [
       'Pai, reconheço que quero controlar tudo: as pessoas, os prazos, o futuro. Mas hoje eu escolho confiar em Ti mais do que no meu próprio entendimento.',
       'O que está fora do meu alcance está dentro do Teu cuidado. O que eu não vejo, Tu vês. O que eu não sei, Tu já sabes.',
@@ -161,7 +153,7 @@ export const TRACKS: Track[] = [
     referencia: 'Lamentações 3:23',
     duracao: '3 min',
     categoria: 'dia',
-    mp3: '/audios/10.mp3',
+    mp3: '/audios/audios/10.mp3',
     texto: [
       'Senhor, a Tua fidelidade me alcança a cada manhã. Este novo dia é presente Tuo, não fruto do meu esforço.',
       'Renova em mim a esperança. O que ficou para trás fica para trás; diante de mim, abres caminho novo.',
@@ -176,7 +168,7 @@ export const TRACKS: Track[] = [
     referencia: '2 Coríntios 10:5',
     duracao: '4 min',
     categoria: 'ansiedade',
-    mp3: '/audios/11.mp3',
+    mp3: '/audios/audios/11.mp3',
     texto: [
       'Deus, os meus pensamentos se voltam contra mim: acusações, medos, cenários que ainda não aconteceram.',
       'Hoje eu peço a Tua ajuda para tomar cada pensamento e entregá-lo a Ti. Renova a minha mente com a Tua verdade.',
@@ -191,7 +183,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 121:4',
     duracao: '3 min',
     categoria: 'dormir',
-    mp3: '/audios/12.mp3',
+    mp3: '/audios/audios/12.mp3',
     texto: [
       'Guardião de Israel, Tu não dormes nem adormeces. Enquanto eu durmo, Tu vela por mim e pelos meus.',
       'Cobre a minha casa, a minha família, a minha saúde e o meu coração durante toda a noite.',
@@ -206,7 +198,7 @@ export const TRACKS: Track[] = [
     referencia: 'Lamentações 3:22-23',
     duracao: '4 min',
     categoria: 'dia',
-    mp3: '/audios/13.mp3',
+    mp3: '/audios/audios/13.mp3',
     texto: [
       'Senhor, hoje pode ser um dia difícil. Não sei o que virá, mas sei quem me sustenta.',
       'A Tua compaixão por mim não tem fim. As Tuas misericórdias chegam renovas a cada manhã, e hoje não será diferente.',
@@ -221,7 +213,7 @@ export const TRACKS: Track[] = [
     referencia: 'Salmo 46:10',
     duracao: '4 min',
     categoria: 'dormir',
-    mp3: '/audios/14.mp3',
+    mp3: '/audios/audios/14.mp3',
     texto: [
       'Deus, aquieta o meu coração. Cala a pressa, as demandas e o barulho dentro de mim.',
       'Neste silêncio, eu quero saber que Tu és Deus e que o mundo continua firme nas Tuas mãos.',
@@ -236,7 +228,7 @@ export const TRACKS: Track[] = [
     referencia: '1 Pedro 5:7',
     duracao: '5 min',
     categoria: 'dormir',
-    mp3: '/audios/15.mp3',
+    mp3: '/audios/audios/15.mp3',
     texto: [
       'Senhor, o dia chegou ao fim. Entrego a Ti tudo o que vivi: as alegrias que recebi com gratidão e as dores que ainda machucam.',
       'Nada do que aconteceu escapa ao Teu cuidado. Perdoa as minhas falhas, cura as minhas feridas e prepara-me para um novo amanhã.',
