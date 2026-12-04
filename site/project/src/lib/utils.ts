@@ -25,6 +25,17 @@ export function formatarTempo(segundos: number): string {
   return `${m}:${s.toString().padStart(2, '0')}`;
 }
 
+export function lerDuracao(audio: HTMLAudioElement): number | undefined {
+  const duracao = audio.duration;
+  return audio.readyState >= audio.HAVE_METADATA && Number.isFinite(duracao) && duracao > 0
+    ? duracao
+    : undefined;
+}
+
+export function formatarDuracao(segundos?: number): string {
+  return segundos && Number.isFinite(segundos) && segundos > 0 ? formatarTempo(segundos) : '--:--';
+}
+
 /** Contagem regressiva do timer em segundos, exibindo os segundos restantes do minuto atual. */
 export function formatarTimer(segundos: number): string {
   if (segundos <= 0) return '0:00';

@@ -4,7 +4,7 @@ import {
 } from 'lucide-react';
 import type { Track } from '@/data/tracks';
 import { usePlayer, type TimerMinutos } from '@/hooks/usePlayer';
-import { formatarTempo, formatarTimer, CATEGORIAS } from '@/lib/utils';
+import { formatarDuracao, formatarTempo, formatarTimer, CATEGORIAS } from '@/lib/utils';
 import type { Progresso } from '@/hooks/useProgresso';
 
 type Props = {
@@ -160,7 +160,7 @@ export function Player({
             </div>
             <div className="mt-1.5 flex justify-between text-[11px] tabular-nums text-cream/40">
               <span>{formatarTempo(tempoAtual)}</span>
-              <span>{formatarTempo(duracaoTotal)}</span>
+              <span>{formatarDuracao(duracaoTotal)}</span>
             </div>
           </div>
 
