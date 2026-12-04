@@ -1,11 +1,13 @@
 import { useState } from 'react';
 import { Home } from '@/components/Home';
 import { Player } from '@/components/Player';
+import { useDuracoes } from '@/hooks/useDuracoes';
 import { useProgresso } from '@/hooks/useProgresso';
 import { TRACKS, type Track } from '@/data/tracks';
 
 export default function App() {
   const [faixaAtiva, setFaixaAtiva] = useState<Track | null>(null);
+  const duracoes = useDuracoes();
   const { progresso, alternarFavorito, marcarConcluida } = useProgresso();
 
   const fecharPlayer = () => {
@@ -25,7 +27,7 @@ export default function App() {
           aoVoltar={fecharPlayer}
         />
       ) : (
-        <Home progresso={progresso} aoAbrirFaixa={setFaixaAtiva} />
+        <Home duracoes={duracoes} progresso={progresso} aoAbrirFaixa={setFaixaAtiva} />
       )}
     </div>
   );

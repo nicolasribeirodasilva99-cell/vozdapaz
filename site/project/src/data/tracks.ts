@@ -3,7 +3,6 @@ export type Track = {
   titulo: string;
   versiculo: string;
   referencia: string;
-  duracao: string;
   categoria: 'dormir' | 'ansiedade' | 'dia';
   /** Cole aqui a URL do arquivo MP3 da oração. Enquanto estiver vazio (''), o app usa a voz do navegador. */
   mp3: string;
@@ -16,7 +15,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Entregar a Ansiedade',
     versiculo: 'Lançai sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.',
     referencia: '1 Pedro 5:7',
-    duracao: '3 min',
     categoria: 'ansiedade',
     mp3: '/audios/audios/1.mp3',
     texto: [
@@ -31,7 +29,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Dormir em Paz',
     versiculo: 'Deixo-vos a paz, a minha paz vos dou. Não se turbe o vosso coração.',
     referencia: 'João 14:27',
-    duracao: '4 min',
     categoria: 'dormir',
     mp3: '/audios/audios/2.mp3',
     texto: [
@@ -46,7 +43,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração contra o Medo da Noite',
     versiculo: 'Não temerás espanto noturno, nem seta que voe de dia.',
     referencia: 'Salmo 91:5',
-    duracao: '3 min',
     categoria: 'dormir',
     mp3: '/audios/audios/3.mp3',
     texto: [
@@ -61,7 +57,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Calmar a Mente',
     versiculo: 'Conservarás em paz aquele que tem a mente firme em Ti.',
     referencia: 'Isaías 26:3',
-    duracao: '4 min',
     categoria: 'ansiedade',
     mp3: '/audios/audios/4.mp3',
     texto: [
@@ -76,7 +71,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Começar o Dia com Deus',
     versiculo: 'De manhã, ouve-me, Senhor! De manhã apresento a Ti a minha oração.',
     referencia: 'Salmo 5:3',
-    duracao: '3 min',
     categoria: 'dia',
     mp3: '/audios/audios/5.mp3',
     texto: [
@@ -91,7 +85,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração em Tempo de Crise',
     versiculo: 'Ouvi-me no dia da angústia; clamarei e Tu me responderás.',
     referencia: 'Salmo 20:1',
-    duracao: '4 min',
     categoria: 'ansiedade',
     mp3: '/audios/audios/6.mp3',
     texto: [
@@ -106,7 +99,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração de Gratidão ao Acordar',
     versiculo: 'Este é o dia que fez o Senhor; alegremo-nos e nele exultemos.',
     referencia: 'Salmo 118:24',
-    duracao: '3 min',
     categoria: 'dia',
     mp3: '/audios/audios/7.mp3',
     texto: [
@@ -121,7 +113,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para o Sono Tranquilo',
     versiculo: 'Poderosa mão do Senhor me protege; em paz me deito e logo adormeço.',
     referencia: 'Salmo 4:8',
-    duracao: '4 min',
     categoria: 'dormir',
     mp3: '/audios/audios/8.mp3',
     texto: [
@@ -136,7 +127,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Aceitar o que não Posso Controlar',
     versiculo: 'Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento.',
     referencia: 'Provérbios 3:5',
-    duracao: '4 min',
     categoria: 'ansiedade',
     mp3: '/audios/audios/9.mp3',
     texto: [
@@ -151,7 +141,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Abrir o Dia com Gratidão e Fé',
     versiculo: 'Os Teus favores se renovam a cada manhã; grande é a Tua fidelidade.',
     referencia: 'Lamentações 3:23',
-    duracao: '3 min',
     categoria: 'dia',
     mp3: '/audios/audios/10.mp3',
     texto: [
@@ -166,7 +155,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Livrar-se de Pensamentos Negativos',
     versiculo: 'Trazendo todo pensamento cativo à obediência de Cristo.',
     referencia: '2 Coríntios 10:5',
-    duracao: '4 min',
     categoria: 'ansiedade',
     mp3: '/audios/audios/11.mp3',
     texto: [
@@ -181,7 +169,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Proteção durante a Noite',
     versiculo: 'O Senhor é quem te guarda; não dormitará nem dormirá o guardião de Israel.',
     referencia: 'Salmo 121:4',
-    duracao: '3 min',
     categoria: 'dormir',
     mp3: '/audios/audios/12.mp3',
     texto: [
@@ -196,7 +183,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Dias Difíceis',
     versiculo: 'A Sua compassão não acaba; as Suas misericórdias se renovam a cada manhã.',
     referencia: 'Lamentações 3:22-23',
-    duracao: '4 min',
     categoria: 'dia',
     mp3: '/audios/audios/13.mp3',
     texto: [
@@ -211,7 +197,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração para Silenciar o Coração',
     versiculo: 'Aquietai-vos e sabei que Eu sou Deus.',
     referencia: 'Salmo 46:10',
-    duracao: '4 min',
     categoria: 'dormir',
     mp3: '/audios/audios/14.mp3',
     texto: [
@@ -226,7 +211,6 @@ export const TRACKS: Track[] = [
     titulo: 'Oração de Entrega Final do Dia',
     versiculo: 'Lançai a vossa ansiedade sobre Ele, porque Ele cuida de vós.',
     referencia: '1 Pedro 5:7',
-    duracao: '5 min',
     categoria: 'dormir',
     mp3: '/audios/audios/15.mp3',
     texto: [

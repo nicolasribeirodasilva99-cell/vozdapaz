@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Moon, Sunrise, Sun, CloudMoon, Heart, CheckCircle2, ChevronRight, Play, Clock } from 'lucide-react';
 import { TRACKS, type Track } from '@/data/tracks';
-import { CATEGORIAS, getSaudacao, type Categoria } from '@/lib/utils';
+import { CATEGORIAS, formatarDuracao, getSaudacao, type Categoria } from '@/lib/utils';
 import type { Progresso } from '@/hooks/useProgresso';
 
 type Props = {
+  duracoes: Partial<Record<number, number>>;
   progresso: Progresso;
   aoAbrirFaixa: (track: Track) => void;
 };
@@ -15,7 +16,7 @@ const ICONE_CATEGORIA: Record<Categoria, typeof Moon> = {
   dia: Sunrise,
 };
 
-export function Home({ progresso, aoAbrirFaixa }: Props) {
+export function Home({ duracoes, progresso, aoAbrirFaixa }: Props) {
   const [filtro, setFiltro] = useState<Categoria | 'todas'>('todas');
   const saudacao = getSaudacao();
 
@@ -40,11 +41,12 @@ export function Home({ progresso, aoAbrirFaixa }: Props) {
         <p className="mt-1 text-sm text-cream/40">15 orações para ansiedade e sono</p>
       </header>
 
-      <div className="-mx-5 mb-8 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div className="mb-8 flex flex-wrap justify-center gap-2 pb-1">
         {CATEGORIAS.map((c) => (
           <button
             key={c.id}
             onClick={() => setFiltro(c.id)}
+            aria-pressed={filtro === c.id}
             className={`shrink-0 rounded-full border px-4 py-2.5 text-xs font-medium tracking-wide transition-all duration-200 active:scale-95 ${
               filtro === c.id
                 ? 'border-gold/60 bg-gold/15 text-gold shadow-[0_0_16px_rgba(212,180,131,0.15)]'
@@ -100,7 +102,7 @@ export function Home({ progresso, aoAbrirFaixa }: Props) {
                         <Icone className="h-3 w-3" /> {rotuloCategoria(track.categoria)}
                       </span>
                       <span className="inline-flex items-center gap-1">
-                        <Clock className="h-3 w-3" /> {track.duracao}
+                        <Clock className="h-3 w-3" /> {formatarDuracao(duracoes[track.id])}
                       </span>
                       <span className="inline-flex items-center gap-1 text-gold/50">
                         <Play className="h-3 w-3" /> Ouvir

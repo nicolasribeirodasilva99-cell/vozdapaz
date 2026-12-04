@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Track } from '@/data/tracks';
+import { lerDuracao } from '@/lib/utils';
 
 export type TimerMinutos = 0 | 5 | 10 | 15;
 
@@ -224,23 +225,28 @@ export function usePlayer(track: Track, aoTerminar: () => void) {
   // Elemento de áudio quando existe MP3
   useEffect(() => {
     if (!usaAudio) return;
-    const audio = new Audio(track.mp3);
+    const audio = new Audio();
     audio.preload = 'metadata';
     audioRef.current = audio;
     const aoTempo = () => setTempoAtual(audio.currentTime);
-    const aoMeta = () => setDuracaoTotal(audio.duration || 0);
+    const aoMeta = () => setDuracaoTotal(lerDuracao(audio) ?? 0);
     const aoFim = () => {
       setTocando(false);
       aoTerminarRef.current();
     };
     audio.addEventListener('timeupdate', aoTempo);
     audio.addEventListener('loadedmetadata', aoMeta);
+    audio.addEventListener('durationchange', aoMeta);
     audio.addEventListener('ended', aoFim);
+    audio.src = track.mp3;
     return () => {
       audio.pause();
       audio.removeEventListener('timeupdate', aoTempo);
       audio.removeEventListener('loadedmetadata', aoMeta);
+      audio.removeEventListener('durationchange', aoMeta);
       audio.removeEventListener('ended', aoFim);
+      audio.removeAttribute('src');
+      audio.load();
       audioRef.current = null;
     };
   }, [usaAudio, track.mp3]);
